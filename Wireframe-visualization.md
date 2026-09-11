@@ -1,0 +1,10 @@
+Welcome to the Movie list application wiki! (school assignment page).
+￼
+<img width="2347" height="2041" alt="IMG_3596" src="https://github.com/user-attachments/assets/d3bf2fc2-9f34-4d6f-a491-3a1ec7e494fc" />
+<img width="1920" height="1080" alt="Untitled design" src="https://github.com/user-attachments/assets/de3bab3e-5059-452a-976e-f08248901e53" />
+
+
+
+Listed above are both representations of what I have planned with developing the App. Any advice would be useful for understanding more on the process. I was thinking in the future with the structure would have it so the user never has to move backward through several screens to reach a main area of the app, which keeps the number of taps required for the most common action, adding a movie, very low. The Add Movie button appears on both the Home Dashboard and the Watchlist screen because adding a title is the action a user is most likely to perform when the app is opened.
+By majking the screen follows the same visual pattern: a title bar across the top, a content area in the middle, and navigation across the bottom. Repeating this layout across all five screens gives the app a consistent feel and makes it easier for a first time user to predict where controls will be. Checkboxes are used on both the Watchlist and Watched screens so the same visual symbol always means the same thing, with an empty box for a movie that has not been watched and a filled box for one that has.
+The Movie Details screen acts as the hub for all editing actions. Rather than spreading Edit, Delete, Rate, and Mark as Watched across multiple screens, they are grouped in one place so the user learns a single location for managing an individual title. This also simplifies the underlying code, since every change to a movie record originates from the same screen.
